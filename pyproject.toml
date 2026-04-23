@@ -1,0 +1,22 @@
+[project]
+name = "donutstats-cli"
+version = "0.1.0"
+description = "Clean terminal stats viewer for the DonutSMP API"
+readme = "README.md"
+authors = [
+    { name = "jkramer5103", email = "info@jkramertech.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.1",
+    "pillow>=11.2.1",
+    "rich>=14.1.0",
+    "typer>=0.16.1",
+]
+
+[project.scripts]
+dstats = "donutstats_cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.28,<0.10.0"]
+build-backend = "uv_build"
